@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>PP — AI in Construction</title>
+<meta name="description" content="AI in Construction hub with assignments (LLM evaluations, GPT creation, tool lists, book/research) and weekly articles with presentations and interactive components." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+<style>
+/* small helpers specific to this page; move to styles.css if you like */
+.btn.dark { background:#2a2a2e; color:var(--ink); border:1px solid var(--line); }
+.card-list { display:grid; gap:1rem; }
+.card { background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:1rem; }
+</style>
+</head>
+<body>
+<header class="site-header">
+<div class="container hdr">
+<a class="brand" href="index.html">PP </a>
+<nav id="site-nav" class="nav-links" aria-label="Main">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="work.html">Work</a>
+<a class="active" href="ai-in-construction.html" aria-current="page">AI in Construction</a>
+<a href="contact.html">Contact</a>
+</nav>
+<button class="menu-toggle" aria-controls="site-nav" aria-expanded="false">☰</button>
+</div>
+</header>
+
+<main id="main">
+<section class="page-hero">
+<div class="container">
+<h1>AI in Construction</h1>
+<p class="lede">
+This website covers my course <strong>AI in Construction hub</strong> with assignments
+(<em>LLM evaluations, GPT creation, tool lists, book/research</em>) and weekly articles
+(<em>Weeks 1–10</em>) each with a presentation and interactive component.
+</p>
+</div>
+</section>
+
+<!-- Projects preview -->
+<section class="container prose">
+<h2>Projects</h2>
+<p>
+This includes all my projects done over coursework like <em>Evaluating LLM with construction scenario prompts</em>,
+<em>Creation of GPT</em>, <em>AI-synthesized tools list</em>, <em>Book review</em>, and the <em>Final project</em>.
+</p>
+<div class="card-list">
+<div class="card">
+<h3>Coursework Projects</h3>
+<ul>
+<li>Evaluating LLMs using construction scenario prompts</li>
+<li>Creation of a custom GPT</li>
+<li>AI tools in construction (curated lists + analysis)</li>
+<li>Book/Research review</li>
+<li>Final project</li>
+</ul>
+<div class="cta-row">
+<!-- DARK button per your request -->
+<a class="btn dark" href="projects.html">See more →</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Weekly Articles preview -->
+<section class="container prose">
+<h2>Weekly Articles (Weeks 1–10)</h2>
+<p>
+This includes my weekly articles, which involve presentation and interactive components of
+<strong>Key insights</strong>, <strong>Societal impact</strong>, and <strong>its impact or potential impact on the construction industry</strong>.
+</p>
+<div class="card">
+<p>Browse the ten weeks of articles, each with a deck and a small interactive component.</p>
+<div class="cta-row">
+<!-- DARK button (instead of white) -->
+<a class="btn dark" href="weekly.html">See more →</a>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="site-footer">
+<div class="container"><p>© <span id="yr"></span> PP — Preetham Puttaswamy</p></div>
+</footer>
+
+<script>
+const btn=document.querySelector('.menu-toggle');const nav=document.getElementById('site-nav');
+btn.addEventListener('click',()=>{const o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o?'true':'false');});
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>

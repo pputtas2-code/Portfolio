@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>PP — Contact</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="site-header">
+<div class="container hdr">
+<a class="brand" href="index.html">PP </a>
+<nav id="site-nav" class="nav-links" aria-label="Main">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="work.html">Work</a>
+<a href="ai-in-construction.html">AI in Construction</a>
+<a class="active" href="contact.html" aria-current="page">Contact</a>
+</nav>
+<button class="menu-toggle" aria-controls="site-nav" aria-expanded="false">☰</button>
+</div>
+</header>
+
+<section class="page-hero">
+<div class="container">
+<h1>Contact</h1>
+<p class="lede">
+“Like what you see? Let’s connect. I’d love to hear about your ideas, projects,
+or opportunities where my skills can make an impact.”
+</p>
+</div>
+</section>
+
+<section class="contact container contact-grid">
+<div>
+<h2>Reach me</h2>
+<ul class="contact-list">
+<li><a href="mailto:pputtas2@asu.edu">pputtas2@asu.edu</a></li>
+<li><a href="https://www.linkedin.com/in/preethamputaswamy" target="_blank" rel="noopener">LinkedIn</a></li>
+</ul>
+</div>
+
+<form class="contact-form" action="#" method="post" onsubmit="return false" aria-label="Contact form (static)">
+<label> Name <input type="text" placeholder="Your name" required></label>
+<label> Email <input type="email" placeholder="you@example.com" required></label>
+<label> Message <textarea rows="5" placeholder="Tell me about your idea or project" required></textarea></label>
+<button class="btn" type="submit">Send message</button>
+<p class="form-note">This is a static demo form. Replace the <code>action</code> with your form endpoint.</p>
+</form>
+</section>
+
+<footer class="site-footer">
+<div class="container"><p>© <span id="yr"></span> PP — <a href="mailto:pputtas2@asu.edu">pputtas2@asu.edu</a></p></div>
+</footer>
+
+<script>
+const btn=document.querySelector('.menu-toggle');const nav=document.getElementById('site-nav');
+btn.addEventListener('click',()=>{const o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o?'true':'false');});
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>

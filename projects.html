@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>PP — AI Projects</title>
+<meta name="description" content="Evaluating LLMs, custom GPT creation, AI tools in construction, book review, and a final project — with links to decks and resources." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+<style>
+details{background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:.8rem 1rem;}
+details + details{margin-top:1rem;}
+summary{cursor:pointer; font-weight:700; font-family:var(--serif);}
+.note{color:#e9e6e1;}
+.links a{color:var(--accent); text-decoration:underline; text-underline-offset:3px;}
+.pill{display:inline-block; border:1px solid var(--line); border-radius:999px; padding:.25rem .55rem; margin-right:.35rem; font-size:.85rem; opacity:.9}
+</style>
+</head>
+<body>
+<header class="site-header">
+<div class="container hdr">
+<a class="brand" href="index.html">PP </a>
+<nav id="site-nav" class="nav-links" aria-label="Main">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="work.html">Work</a>
+<a href="ai-in-construction.html">AI in Construction</a>
+<a href="contact.html">Contact</a>
+</nav>
+<button class="menu-toggle" aria-controls="site-nav" aria-expanded="false">☰</button>
+</div>
+</header>
+
+<main id="main">
+<section class="page-hero">
+<div class="container">
+<h1>AI in Construction — Projects</h1>
+<p class="lede">Dropdowns below include briefs and links to presentations/resources.</p>
+</div>
+</section>
+
+<section class="container prose">
+<!-- 1: Evaluating LLMs -->
+<details open>
+<summary>Evaluating LLMs Using Construction Scenario Prompts <span class="pill">GPT</span><span class="pill">Gemini</span><span class="pill">Grok</span><span class="pill">Claude</span></summary>
+<div class="note">
+<p><strong>Brief:</strong> This project explores how different prompt styles and levels of contextual information affect
+the quality, relevance, and accuracy of AI-generated responses across various LLMs (GPT, Gemini, Grok, Claude).
+The focus is on prompt engineering and context design in construction-related scenarios to improve communication
+and productivity and to check how different LLMs respond to the same prompt.</p>
+<p><strong>Scenario:</strong> Draft a COR for relocating tray and 4 inch EMT at Area A-110. The work is performed during night hours.</p>
+<p class="links"><strong>PDF link:</strong>
+<a target="_blank" rel="noopener" href="https://docs.google.com/presentation/d/1SK7SARDxCbddZnpmBrEgWDQxWl3uj_r5/edit?usp=share_link&ouid=113645766454446720322&rtpof=true&sd=true">View presentation</a>
+</p>
+</div>
+</details>
+
+<!-- 2: Creation of GPT -->
+<details>
+<summary>Creation of GPT</summary>
+<div class="note">
+<p><strong>Description:</strong> This focuses on how generative AI can be used in the construction industry. Students find
+real-world problems in the field and create a custom GPT with ChatGPT to tackle or improve specific tasks.</p>
+<p class="links"><strong>PDF link:</strong>
+<a target="_blank" rel="noopener" href="https://drive.google.com/file/d/1-L8wx1kFJFBlZQ0qpK969ji8zm897rDl/view?usp=share_link">View file</a>
+</p>
+</div>
+</details>
+
+<!-- 3: AI tools in construction -->
+<details>
+<summary>AI Tools in Construction</summary>
+<div class="note">
+<p><strong>Sheets & Decks:</strong></p>
+<ul>
+<li>Part 1 &amp; 2 (Sheet):
+<a target="_blank" rel="noopener" href="https://docs.google.com/spreadsheets/d/1QtU00FIXK34A3VqSsNI8bC1IB0ZFpM8r/edit?usp=share_link&ouid=113645766454446720322&rtpof=true&sd=true">Open Google Sheet</a>
+</li>
+<li>Part 3 (Deck):
+<a target="_blank" rel="noopener" href="https://docs.google.com/presentation/d/1-CVYMx41XZcVLvHXhaGfO9vQhoNzCQvP/edit?usp=share_link&ouid=113645766454446720322&rtpof=true&sd=true">Open Presentation</a>
+</li>
+</ul>
+</div>
+</details>
+
+<!-- 4: Book review -->
+<details>
+<summary>Book Review</summary>
+<div class="note">
+<p>Critical reading on AI and construction productivity/safety, focusing on practical frameworks and evidence-backed use cases.</p>
+<p class="links"><em>Artifacts to be added here (summary PDF, notes, citations).</em></p>
+</div>
+</details>
+
+<!-- 5: Final project -->
+<details>
+<summary>Final Project</summary>
+<div class="note">
+<p>Capstone that integrates scheduling/cost data, RFI drafting support, and safety image analysis into a minimal workflow demo.</p>
+<p class="links"><em>Demo link & documentation coming soon.</em></p>
+</div>
+</details>
+</section>
+</main>
+
+<footer class="site-footer">
+<div class="container"><p>© <span id="yr"></span> PP — Preetham Puttaswamy</p></div>
+</footer>
+
+<script>
+const btn=document.querySelector('.menu-toggle');const nav=document.getElementById('site-nav');
+btn.addEventListener('click',()=>{const o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o?'true':'false');});
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>

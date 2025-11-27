@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>PP — Work</title>
+<meta name="description" content="Featured projects by Preetham Puttaswamy in construction management, sustainability, VDC/BIM, and infrastructure." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<!-- Header -->
+<header class="site-header">
+<div class="container hdr">
+<a class="brand" href="index.html">PP </a>
+<nav id="site-nav" class="nav-links" aria-label="Main">
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a class="active" href="work.html" aria-current="page">Work</a>
+<a href="ai-in-construction.html">AI in Construction</a>
+<a href="contact.html">Contact</a>
+</nav>
+<button class="menu-toggle" aria-controls="site-nav" aria-expanded="false">☰</button>
+</div>
+</header>
+
+<main id="main">
+<!-- Page intro -->
+<section class="page-hero">
+<div class="container">
+<h1>Featured Work</h1>
+<p class="lede">Select projects highlighting sustainable delivery, VDC/BIM coordination, schedule & cost integration, and resilient design.</p>
+</div>
+</section>
+
+<!-- ======= Featured Work (only on this page) ======= -->
+<section class="portfolio" id="featured-work">
+<div class="container">
+<div class="project-grid">
+<!-- 1 -->
+<article class="project-card">
+<figure class="project-media">
+<img src="https://i.ibb.co/5WfZt8sX/Gemini-Generated-Image-kgc738kgc738kgc7.png"
+alt="Comprehensive facility upgrade at ABC Foods manufacturing plant" />
+</figure>
+<h3>Comprehensive Facility Upgrade – ABC Foods Manufacturing</h3>
+<p>
+This project delivered a transformative upgrade for ABC Foods’ 100-year-old manufacturing plant.
+By integrating state-of-the-art automation and modernized infrastructure, we doubled daily
+production capacity and boosted operational efficiency, all while maintaining staffing levels and
+minimizing disruptions. Sustainability and innovation took center stage to secure long-term industry leadership.
+</p>
+</article>
+
+<!-- 2 -->
+<article class="project-card">
+<figure class="project-media">
+<img src="https://i.ibb.co/7tvFTWFr/Gemini-Generated-Image-l0p3l1l0p3l1l0p3.png"
+alt="LEED Platinum sustainable preschool design at Desert Meadows" />
+</figure>
+<h3>Sustainable School Design – Desert Meadows Pre-School (LEED Platinum)</h3>
+<p>
+A showcase in sustainable construction, this project set new benchmarks with advanced recycling,
+eco-friendly materials, and pioneering water management. Achieving LEED v4.1 Platinum, the school
+is now a model for healthy, eco-efficient learning environments that minimize environmental impact.
+</p>
+</article>
+
+<!-- 3 -->
+<article class="project-card">
+<figure class="project-media">
+<img src="https://i.ibb.co/XfKhJMpT/Gemini-Generated-Image-ecl12becl12becl1.png"
+alt="Seismic retrofit solutions to enhance structural resilience" />
+</figure>
+<h3>Seismic Resilience – Structural Retrofit Solutions</h3>
+<p>
+Focused on disaster resilience, this research and project implementation explored advanced retrofit
+techniques to bolster building safety in seismic zones. The project emphasized cost-effectiveness,
+predictive analysis, and the integration of efficient new materials to ensure structural integrity and economic prudence.
+</p>
+</article>
+
+<!-- 4 -->
+<article class="project-card">
+<figure class="project-media">
+<img src="https://i.ibb.co/6Rbt2HvR/Gemini-Generated-Image-vfo2skvfo2skvfo2.png"
+alt="Historic preservation and modern systems integration at Capitol Hill" />
+</figure>
+<h3>Historic Preservation Meets Modern Innovation – Capitol Hill Restoration</h3>
+<p>
+This adaptive reuse project successfully transformed a century-old historic building into a vibrant
+mixed-use development. By honoring architectural heritage while incorporating cutting-edge systems
+for energy efficiency and accessibility, we delivered a landmark that bridges past and present.
+The restoration preserved cultural significance while meeting contemporary code and sustainability standards.
+</p>
+</article>
+
+<!-- 5 -->
+<article class="project-card">
+<figure class="project-media">
+<img src="https://i.ibb.co/GvdXvCT3/Gemini-Generated-Image-66zmjp66zmjp66zm.png"
+alt="Smart, multi-modal urban transit hub using real-time data and sustainable construction" />
+</figure>
+<h3>Smart Infrastructure – Urban Transit Hub Development</h3>
+<p>
+A forward-thinking urban development project that reimagined transit connectivity through integrated
+smart technologies. This multi-modal hub combines pedestrian-friendly design, real-time data systems,
+and sustainable construction practices. The result is a dynamic space that enhances commuter experience
+while reducing environmental impact and supporting future city growth.
+</p>
+</article>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="site-footer">
+<div class="container"><p>© <span id="yr"></span> PP — Preetham Puttaswamy</p></div>
+</footer>
+
+<script>
+const btn=document.querySelector('.menu-toggle');
+const nav=document.getElementById('site-nav');
+btn.addEventListener('click',()=>{const o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o?'true':'false');});
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>

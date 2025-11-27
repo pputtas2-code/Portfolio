@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>PP — About</title>
+<meta name="description" content="About Preetham Puttaswamy — dedicated, goal-oriented student focused on academic excellence, teamwork, and high-quality outcomes." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+<style>
+/* minimal layout helpers specific to this page; optional to move into styles.css */
+.about-wrap { display:grid; gap:1.5rem; grid-template-columns: 1.1fr .9fr; align-items:start; }
+.about-photo { border-radius: var(--radius); overflow:hidden; box-shadow: var(--shadow); }
+.about-photo img { width:100%; height:auto; object-fit:cover; aspect-ratio: 4 / 5; }
+.elsewhere { list-style:none; padding:0; margin:1rem 0 0; display:grid; gap:.45rem; }
+.elsewhere a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 1000px){ .about-wrap { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<!-- Header -->
+<header class="site-header">
+<div class="container hdr">
+<a class="brand" href="index.html">PP </a>
+<nav id="site-nav" class="nav-links" aria-label="Main">
+<a href="index.html">Home</a>
+<a class="active" href="about.html" aria-current="page">About</a>
+<a href="work.html">Work</a>
+<a href="ai-in-construction.html">AI in Construction</a>
+<a href="contact.html">Contact</a>
+</nav>
+<button class="menu-toggle" aria-controls="site-nav" aria-expanded="false">☰</button>
+</div>
+</header>
+
+<main id="main">
+<!-- Page hero -->
+<section class="page-hero">
+<div class="container">
+<h1>About Preetham</h1>
+<p class="lede">Dedicated and goal-oriented; I thrive on collaborative problem-solving and delivering organized, high-quality outcomes.</p>
+</div>
+</section>
+
+<!-- About content -->
+<section class="container prose" style="padding-top:1.2rem">
+<div class="about-wrap">
+<figure class="about-photo">
+<img src="https://i.ibb.co/pB4JdLfV/Whats-App-Image-2025-11-25-at-17-45-28.jpg"
+alt="Portrait of Preetham Puttaswamy" />
+</figure>
+
+<div>
+<h2>Who I am</h2>
+<p>
+I am <strong>Preetham Puttaswamy</strong>, a dedicated and goal-oriented student committed to academic
+excellence and professional growth. I enjoy working collaboratively, approaching challenges with a
+problem-solving mindset, and contributing to well-organized, high-quality outcomes.
+</p>
+
+<h2>Focus & Values</h2>
+<ul>
+<li>Clear communication and structured execution.</li>
+<li>Disciplined, detail-oriented approach to deliverables.</li>
+<li>Continuous learning and practical, technology-driven improvement.</li>
+</ul>
+
+<h2>Elsewhere</h2>
+<ul class="elsewhere">
+<li><a href="https://www.linkedin.com/in/preethamputaswamy" target="_blank" rel="noopener">LinkedIn — /in/preethamputaswamy</a></li>
+<li><a href="mailto:pputtas2@asu.edu">pputtas2@asu.edu</a></li>
+</ul>
+</div>
+</div>
+</section>
+</main>
+
+<!-- Footer with updated email -->
+<footer class="site-footer">
+<div class="container">
+<p>© <span id="yr"></span> PP Digital Portfolio — <a href="mailto:pputtas2@asu.edu">pputtas2@asu.edu</a></p>
+</div>
+</footer>
+
+<script>
+const btn=document.querySelector('.menu-toggle');const nav=document.getElementById('site-nav');
+btn.addEventListener('click',()=>{const o=nav.classList.toggle('open');btn.setAttribute('aria-expanded',o?'true':'false');});
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
